@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abimael Udayakumar | BCA Full Stack AI Development Portfolio</title>
+  <meta name="description" content="Portfolio of Abimael Udayakumar, BCA (Full Stack AI Development) student at Jain University.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;1,9..144,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<header class="nav">
+  <a class="logo" href="#home">Abimael U.</a>
+  <nav id="menu" aria-label="Main">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+    <a href="#achievements">Achievements</a><a href="#projects">Projects</a>
+    <a href="#certifications">Certifications</a><a href="#activities">Activities</a>
+    <a href="#education">Education</a><a href="#contact">Contact</a>
+  </nav>
+  <button id="theme" class="icon-btn" aria-label="Switch light or dark mode">Light</button>
+  <button id="burger" class="icon-btn burger" aria-label="Open menu" aria-expanded="false">Menu</button>
+</header>
+
+<main>
+<!-- ===== HERO: the magazine cover ===== -->
+<section id="home" class="hero wrap">
+  <div class="hero-text">
+    <p class="byline">BCA in Full Stack AI Development, first year, Jain University</p>
+    <h1>Abimael<br>Udayakumar</h1>
+    <p class="typing" aria-live="off"><span id="typed"></span><i class="caret"></i></p>
+    <p class="lede">An enthusiastic BCA student specialising in Full Stack AI Development, passionate about building web applications and exploring how AI can make them smarter. Currently learning the fundamentals of programming, web technologies and AI through projects and continuous practice.</p>
+    <div class="actions">
+      <a class="btn primary" href="resume.pdf" download>Download resume</a>
+      <a class="btn" href="#projects">View my projects</a>
+      <a class="btn ghost" href="https://github.com/abimaeludayakumarpp" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/abimael-udayakumar-ab353933b" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+  <figure class="cover-photo">
+    <img src="images/profile.jpg" alt="Portrait of Abimael Udayakumar in a dark blazer and white shirt">
+    <figcaption>Abimael Udayakumar, building toward full stack and AI development.</figcaption>
+  </figure>
+</section>
+
+<div class="ticker" aria-hidden="true"><div id="ticker"></div></div>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="sec wrap rv">
+  <div class="side"><h2>About me</h2><p>The story so far.</p></div>
+  <div class="body about">
+    <img class="about-img" src="images/profile.jpg" alt="Abimael Udayakumar, smaller portrait">
+    <p class="dropcap">I'm a first-year BCA student at Jain University, specialising in Full Stack AI Development. [EDIT: write 2 to 3 sentences about your school background and what you studied before BCA.]</p>
+    <blockquote>I want to build things people use, and make them smarter with AI.</blockquote>
+    <p>[EDIT: Why you chose BCA and this specialisation.] [EDIT: Your interest in programming, and which languages you enjoy most.]</p>
+    <p>My goal is to learn frontend, backend, databases and AI integration, and grow into a full stack or AI-enabled application developer. [EDIT: add your own learning goals.]</p>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills" class="sec wrap rv">
+  <div class="side"><h2>Skills</h2><p>What I use, and how well I know it today.</p></div>
+  <div class="body"><div id="skillList" class="skills"></div></div>
+</section>
+
+<!-- ===== ACHIEVEMENTS (feature section) ===== -->
+<section id="achievements" class="sec feature">
+  <div class="wrap sec-grid">
+    <div class="side"><h2>Achievements</h2><p>The feature story. Every entry below is a sample: replace it with something you have really done.</p></div>
+    <div class="body">
+      <div id="filters" class="filters" role="tablist" aria-label="Achievement categories"></div>
+      <div id="achList"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects" class="sec wrap rv">
+  <div class="side"><h2>Projects</h2><p>Sample ideas to build and replace with your own work.</p></div>
+  <div class="body" id="projList"></div>
+</section>
+
+<!-- ===== CERTIFICATIONS ===== -->
+<section id="certifications" class="sec wrap rv">
+  <div class="side"><h2>Certifications</h2><p>Placeholders until you earn them.</p></div>
+  <div class="body"><div id="certGrid" class="certs"></div></div>
+</section>
+
+<!-- ===== ACTIVITIES ===== -->
+<section id="activities" class="sec wrap rv">
+  <div class="side"><h2>Workshops and activities</h2><p>Where I showed up and joined in.</p></div>
+  <div class="body"><ol id="actList" class="timeline"></ol></div>
+</section>
+
+<!-- ===== EDUCATION ===== -->
+<section id="education" class="sec wrap rv">
+  <div class="side"><h2>Education</h2></div>
+  <div class="body"><ol id="eduList" class="timeline"></ol></div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="sec wrap rv">
+  <div class="side"><h2>Contact</h2><p>Say hello.</p></div>
+  <div class="body contact">
+    <ul class="links">
+      <li>Email: abimaeludayakumarp123@gmail.com</li>
+      <li>LinkedIn: <a href="https://www.linkedin.com/in/abimael-udayakumar-ab353933b" target="_blank" rel="noopener">abimael-udayakumar</a></li>
+      <li>GitHub: <a href="https://github.com/abimaeludayakumarp" target="_blank" rel="noopener">abimaeludayakumarp</a></li>
+      <li>Location: [ADD LOCATION, optional]</li>
+    </ul>
+    <form id="form" novalidate>
+      <label>Name<input name="name" autocomplete="name"><small></small></label>
+      <label>Email<input name="email" type="email" autocomplete="email"><small></small></label>
+      <label>Subject<input name="subject"><small></small></label>
+      <label>Message<textarea name="message" rows="5"></textarea><small></small></label>
+      <button class="btn primary" type="submit">Check and send</button>
+      <p id="formMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot wrap">
+  <p>Designed and built by Abimael Udayakumar, BCA Full Stack AI Development, Jain University, 2026.</p>
+  <button id="top" class="icon-btn" aria-label="Back to top">Back to top</button>
+</footer>
+
+<dialog id="certDialog"><h3 id="certTitle"></h3><div class="proof big">Certificate image goes here</div><p id="certMeta"></p><button class="btn" id="certClose">Close</button></dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
